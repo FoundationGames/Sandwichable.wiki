@@ -2,7 +2,7 @@ This is a quick guide on getting started with Sandwichable.
 
 ## Making a Simple Sandwich
 
-To make a very basic sandwich, all you will need are 2 bread and a few of your favorite food items. Firstly, you will want to make a Sandwich Table. Afterwards, place it down. Right-click the table with a piece of bread. The bread will be place on the table. Add the rest of your food. Only food items can be placed on the table. To remove an item, right click with an empty hand. Place your top bread item, and remove the sandwich by sneaking + right=clicking. The sandwich can now be eaten, and will restore the hunger and saturation of all food inside. Alternatively, you can set it down for display by sneaking + placing.
+To make a very basic sandwich, all you will need are 2 bread and a few of your favorite food items. Firstly, you will want to make a Sandwich Table. Afterwards, place it down. Right-click the table with a piece of bread. The bread will be placed on the table. Add the rest of your food. Only food items can be placed on the table. To remove an item, right click with an empty hand. Place your top bread item, and remove the sandwich by sneaking + right=clicking. The sandwich can now be eaten, and will restore the hunger and saturation of all food inside. Alternatively, you can set it down for display by sneaking + placing.
 
 
 ## Sliced and Toasted bread
