@@ -1,3 +1,5 @@
+![A display of the features in Sandwichable.](https://github.com/FoundationGames/MinecraftUtilsDownloads/raw/master/sandwichable/wiki_banner.png)
+
 ## Overview
 
 The sandwich is the staple item of Sandwichable, a modular stack of food items with a base and crown of bread. Sandwiches can be made using a Sandwich Table, up to 127 items high. They will restore the full food value of their ingredients, and apply any abilities that the contained foods give the player (chorus fruit teleportation, potion effects, bowls from stews). Foxes can also eat sandwiches.
