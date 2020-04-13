@@ -5,4 +5,4 @@ This is the official wiki for the mod Sandwichable.
 CurseForge
 
 ## Get Started:
-Getting Started with Sandwichable
+<a href="https://github.com/FoundationGames/Sandwichable/wiki/Getting-Started">Getting Started with Sandwichable</a>
