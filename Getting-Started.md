@@ -1,4 +1,4 @@
-This is a quick guide on getting started with Sandwichable.
+This is a quick guide on getting started with Sandwichable. (THIS PAGE IS NOT COMPLETE!)
 
 ## Making a Simple Sandwich
 
