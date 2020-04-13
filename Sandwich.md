@@ -1,4 +1,3 @@
-![A display of the features in Sandwichable.](https://github.com/FoundationGames/MinecraftUtilsDownloads/raw/master/sandwichable/wiki_banner.png)
 
 ## Overview
 
