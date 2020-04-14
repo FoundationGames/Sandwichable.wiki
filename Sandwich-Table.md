@@ -9,4 +9,5 @@ You can use a Sandwich Table to make a sandwich. Start by placing a bread-base i
 ## Issues
 Please report issues on the Issue Tracker.
 ## Gallery
-No images.
+![Making chicken sandwiches.](https://github.com/FoundationGames/MinecraftUtilsDownloads/raw/master/sandwichable/wiki/gallery/chicken-sandwiches.png)
+![Making a large sandwich.](https://github.com/FoundationGames/MinecraftUtilsDownloads/raw/master/sandwichable/wiki/gallery/making-large-sandwich.png)
