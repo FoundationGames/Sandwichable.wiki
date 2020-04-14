@@ -8,10 +8,7 @@ The sandwich is the staple item of Sandwichable, a modular stack of food items w
 To create a sandwich, you will need a bread base item (configurable through data, for modpack devs). This includes vanilla bread, bread slices, or toasted bread slices. Place your bread base item on the sandwich table, then stack upon it any food items you choose (compatible with other mods' food items). To finish, place a bread item on top and shift-click the table. The sandwich can be sneak-placed or eaten normally.
 
 ## Issues
--Sandwiches appear as barrier icons when data is null (intentional, may be changed)<br>
--Sandwiches are off-center<br>
--Sandwiches are too OP (may be changed in the future, with size affecting eat times, with config option)<br>
-Please report bugs to the issue tracker.
+Please report issues to the Issue Tracker.
 
 ## Gallery
 No images.
