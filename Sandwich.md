@@ -11,4 +11,5 @@ To create a sandwich, you will need a bread base item (configurable through data
 Please report issues on the Issue Tracker.
 
 ## Gallery
-No images.
+![Various sandwiches.](https://github.com/FoundationGames/MinecraftUtilsDownloads/raw/master/sandwichable/wiki/gallery/various-sandwiches.png)
+![Eating large sandwich.](https://github.com/FoundationGames/MinecraftUtilsDownloads/raw/master/sandwichable/wiki/gallery/eating-large-sandwich.png)
