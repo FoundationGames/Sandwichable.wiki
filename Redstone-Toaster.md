@@ -9,4 +9,4 @@ To use a toaster, all you will need are some uncooked items, such as Bread Slice
 ## Issues
 Please report issues on the Issue Tracker.
 ## Gallery
-![Toasters toasting.](x-github-client://openRepo/https://github.com/FoundationGames/MinecraftUtilsDownloads?branch=master&filepath=sandwichable%2Fwiki%2Fgallery%2Ftoasting-bread.png)
+![Toasters toasting.](https://github.com/FoundationGames/MinecraftUtilsDownloads/raw/master/sandwichable/wiki/gallery/toasting-bread.png)
