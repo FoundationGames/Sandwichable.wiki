@@ -8,4 +8,4 @@ When right-clicked on with a milk bucket, a basin will fill up with milk. Wait f
 ## Issues
 Please report issues on the Issue Tracker.
 ## Gallery
-No images.
+![Basins with various fermentation levels.](https://github.com/FoundationGames/MinecraftUtilsDownloads/raw/master/sandwichable/wiki/gallery/basins.png)
