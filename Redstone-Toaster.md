@@ -1,7 +1,7 @@
 ![Redstone Toaster](https://github.com/FoundationGames/MinecraftUtilsDownloads/raw/master/sandwichable/wiki/toaster.png)
 
 ## Overview
-The Redstone Toaster is a block that can be used to toast various items, namely Toasted Bread Slices.
+The Redstone Toaster is a block that can be used to toast various items, namely bread slices.
 ## Obtaining
 To craft a toaster, you will need 2 iron ingots, 3 planks of choice, 1 redstone dust, and 1 lever. It will yield one toaster.<br>
 ![craft toaster](https://github.com/FoundationGames/MinecraftUtilsDownloads/raw/master/sandwichable/wiki/recipes/toaster.png)
