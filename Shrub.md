@@ -2,7 +2,7 @@
 ![Snipped Shrub](https://github.com/FoundationGames/MinecraftUtilsDownloads/raw/master/sandwichable/wiki/shrub_snipped.png)
 
 ## Overview
-Shrubs are a plant in Sandwichable that allows you to obtain lettuce and tomato seeds. They are also great for decoration.
+Shrubs are plants in Sandwichable that allow you to obtain lettuce and tomato seeds. They are also great for decoration.
 ## Obtaining
 Shrubs can commonly be found anywhere in the world where there is grass. Breaking a shrub normally will give you some crop seeds, but breaking it with shears will give you the shrub itself.
 ## Usage
