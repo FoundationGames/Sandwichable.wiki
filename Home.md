@@ -1,5 +1,5 @@
 # Sandwichable Wiki
-This is the official wiki for the Minecraft mod Sandwichable.
+THIS WIKI IS NOT SUPPORTED.
 
 ![A display of the features in Sandwichable.](https://github.com/FoundationGames/MinecraftUtilsDownloads/raw/master/sandwichable/wiki_banner.png)
 
